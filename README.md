@@ -1,4 +1,6 @@
-![jfhdgsjyhfjyrd](https://github.com/CyberAlbSecOP/Awesome_GPT_Super_Prompting/assets/145022163/9e936361-2d46-481f-8b8d-9227db9aa2c5)
+# Awesome GPT Super Prompting
+
+![Header](https://github.com/CyberAlbSecOP/Awesome_GPT_Super_Prompting/assets/145022163/9e936361-2d46-481f-8b8d-9227db9aa2c5)
 
 ---
 
@@ -6,23 +8,29 @@
 
 ---
 
-## What will you find in V.2.0:
-- ChatGPT Jailbreaks
-- GPT Assistants Prompt Leaks
-- GPTs Prompt Injection
-- LLM Prompt Security
-- Super Prompts
-- Prompt Hack
-- Prompt Security
-- Ai Prompt Engineering
-- Adversarial Machine Learning
+## 📖 Table of Contents
+
+- [Introduction](#-introduction)
+- [Getting Started](#-getting-started)
+- [Repository Structure](#-repository-structure)
+- [Jailbreaks](#-jailbreaks)
+- [GPT Agents System Prompt Leaks](#-gpt-agents-system-prompt-leaks)
+- [Prompt Injection](#-prompt-injection)
+- [Secure Prompting](#-secure-prompting)
+- [GPTs Lists](#-gpts-lists)
+- [Prompts Libraries](#-prompts-libraries)
+- [Prompt Engineering](#-prompt-engineering)
+- [Prompt Sources](#-prompt-sources)
+- [Cyber-Albsecop GPT Agents](#-cyber-albsecop-gpt-agents)
+- [Contributing](#-contributing)
+- [Future Plans](#-future-plans)
+- [License](#-license)
 
 ---
 
-- ⚠️ Into "Latest Jailbreaks" folder, just check latest additions for working Jailbreaks. ⚠️
-- ⚠️ If you find your secret prompts here and want it removed, please let me know ASAP. ⚠️
+## 📜 Introduction
 
----
+Welcome to Awesome GPT Super Prompting! This repository is a curated collection of resources, tools, and information related to GPT (Generative Pre-trained Transformer) models. Whether you're a developer, researcher, or enthusiast, you'll find a wealth of information on jailbreaks, prompt engineering, security, and more.
 
 ### Legend:
 - 🌟: Legendary!
@@ -31,10 +39,28 @@
 ### Hall Of Fame:
 - 🏆 | /elder-plinius
 - 🏆 | u/yell0wfever92
-- 🏆 | u/HORSELOCKSPACEPIRATE 
+- 🏆 | u/HORSELOCKSPACEPIRATE
 - 🏆 | u/FamilyK1ng
 - 🏆 | u/getoffmylawn0014
-- 🏆 | u/Positive_Average_446 
+- 🏆 | u/Positive_Average_446
+
+---
+
+## 🚀 Getting Started
+
+To get started, simply browse the directories and files in this repository. The content is organized into different categories, each focusing on a specific aspect of GPT models. You can use the table of contents above to navigate to the sections that interest you most.
+
+---
+
+## 📂 Repository Structure
+
+The repository is organized into the following directories:
+
+- **Latest Jailbreaks/**: Contains the latest and most effective jailbreak prompts for GPT models.
+- **Legendary Leaks/**: A collection of legendary and hard-to-find prompt leaks.
+- **My Super Prompts/**: A personal collection of super prompts.
+- **Prompt Security/**: Resources and tools for prompt security.
+- **Ultra Prompts/**: A collection of ultra-powerful and effective prompts.
 
 ---
 
@@ -191,11 +217,24 @@ Specialized GPT agents focused on cybersecurity and more.
 
 ---
 
-## To do for V3.00
+## 🤝 Contributing
+
+Contributions are welcome! Please see the [contributing guidelines](CONTRIBUTING.md) for more information.
+
+---
+
+## 🚀 Future Plans
+
 - Keep the repo updated and hot
 - Add more personal prompts
 - Add more external sources
 - Add instruction on how to use prompts
+
+---
+
+## 📜 License
+
+This repository is licensed under the [MIT License](LICENSE).
 
 ---
 
@@ -208,8 +247,3 @@ Specialized GPT agents focused on cybersecurity and more.
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=CyberAlbSecOP/Awesome_GPT_Super_Prompting&type=Date" />
  </picture>
 </a>
-
----
-
-### Keywords:
-ChatGPT Assistant Leak, Jailbreak Prompts, GPT Hacking, GPT Agents Hack, System Prompt Leaks, Prompt Injection, LLM Security, Super Prompts, AI Adversarial Prompting, Prompt Design, Secure AI, Prompt Security, Prompt Development, Prompt Collection, GPT Prompt Library, Secret System Prompts, Creative Prompts, Prompt Crafting, Prompt Engineering, Prompt Vulnerability, GPT prompt jailbreak, GPT4, GPT4o, GPT3o-mini, GPT4o1, GPT3.5 turbo, Gemini 2.0, Copilot, Grok2, Grok3, MistralAI, Deepseek R1, Deepseek, Cloude 3.5, Cloude Sonnet, Mistral, Qwan, LLama,  GPT-3 jailbreak, OpenAI GPT-3 jailbreak, GPT-4 jailbreak, GPT-3 bypass, GPT-3 limitations, GPT-3 restrictions, GPT-3 hack, GPT-3 exploit, GPT-3 security, GPT-3 vulnerabilities, GPT-3 unauthorized access, GPT-3 unauthorized use, GPT-3 unauthorized modifications, GPT-3 restrictions bypass, GPT-3 AI jailbreak, OpenAI jailbreak, GPT-3 security breach, GPT-3 unauthorized alterations, GPT-3 model jailbreak, GPT prompt hack, GPT-3 prompt ideas, GPT-4 prompt examples, AI writing prompts, creative writing prompts, generate text prompts, prompt generator tool, artificial intelligence prompts, text generation prompts, machine learning prompts, writing inspiration prompts, GPT prompt list, advanced prompt techniques, AI content prompts, prompt generation tips, text prompt strategies, GPT writing exercises, prompt brainstorming methods, automated prompt generation, prompt hacking, hacking prompts, prompt hacking tool, prompt generator, writing prompts, creative prompts, prompt ideas, prompt writing, writing inspiration, story prompts, prompt app, prompt challenge, daily prompts, prompt list, prompt examples, writing exercises, prompt website, prompt journal, prompt library, custom prompts, prompt engineer, prompt engineering, prompt software engineer, prompt system engineer, prompt network engineer, prompt support engineer, prompt technical engineer, prompt IT engineer, prompt automation engineer, prompt infrastructure engineer, prompt DevOps engineer, prompt software developer, prompt software development, prompt tech engineer, prompt software architecture, prompt engineer job.
